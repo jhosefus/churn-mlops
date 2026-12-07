@@ -1,0 +1,5 @@
+outs:
+- md5: ced87b36d6d2c8872af09cc58b2110f2
+  size: 3691
+  hash: md5
+  path: ventas.csv
